@@ -1,0 +1,16 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+allowBuilds:
+  "@swc/core": true
+catalog:
+  "@types/node": ^24.0.0
+  oxlint: ^1.98.0
+  vite: ^8.4.4
+  vitest: ^5.1.2
+  zod: ^4.6.7
+permissions:
+  "@tanstack/react-router":
+    skills: [react-router, router-query]
+  "@tanstack/router-plugin":
+    skills: true

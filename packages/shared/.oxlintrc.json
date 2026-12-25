@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["eslint", "typescript", "unicorn", "oxc"],
+  "overrides": [
+    {
+      "files": ["**/*.test.ts"],
+      "plugins": ["eslint", "typescript", "unicorn", "oxc", "vitest"]
+    }
+  ],
+  "ignorePatterns": ["dist/**", "coverage/**", ".turbo/**", "node_modules/**"]
+}

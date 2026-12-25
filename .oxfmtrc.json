@@ -1,0 +1,34 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "singleQuote": true,
+  "jsxSingleQuote": false,
+  "tabWidth": 2,
+  "semi": true,
+  "trailingComma": "all",
+  "printWidth": 100,
+  "sortImports": {},
+  "ignorePatterns": [
+    "**/dist/**",
+    "**/.turbo/**",
+    "**/.tanstack/**",
+    "**/coverage/**",
+    "**/.github/**",
+    "pnpm-lock.yaml",
+    "pnpm-workspace.yaml",
+    "**/package.json",
+    "**/tsconfig*.json",
+    "**/routeTree.gen.ts",
+    "**/.agents/skills/**"
+  ],
+  "overrides": [
+    {
+      "files": ["apps/web/**"],
+      "options": {
+        "sortTailwindcss": {
+          "stylesheet": "apps/web/src/index.css",
+          "functions": ["cn", "clsx", "cva"]
+        }
+      }
+    }
+  ]
+}
